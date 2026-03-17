@@ -1,0 +1,7 @@
+{
+  "name": "Math Friend - Bạch Tuộc AD",
+  "description": "Trợ lý học Toán thông minh cho học sinh lớp 6 với phương pháp gợi mở, giúp học sinh tự khám phá lời giải.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
